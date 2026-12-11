@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <meta name="theme-color" content="#18222c" />
+  <title>Курьер: Пиццерия у гор</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <div id="hud">
+    <div class="top-bar">
+      <div id="status" class="pill">День 1 · 08:00 · 0 €</div>
+      <div class="top-actions">
+        <button id="camBtn" class="icon-btn" type="button">3-е</button>
+        <button id="menuBtn" class="icon-btn" type="button">Меню</button>
+      </div>
+    </div>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <div id="stickWrap" class="stick-wrap">
+      <div id="stickKnob" class="stick-knob"></div>
+    </div>
+
+    <div class="right-controls">
+      <button id="exitCarBtn" class="mini-btn hidden" type="button" aria-label="Выйти из машины">Выйти</button>
+      <button id="actionBtn" class="round-btn" type="button">Взять</button>
+      <button id="jumpBtn" class="round-btn small" type="button">Прыг</button>
+    </div>
+  </div>
+
+  <div id="menu" class="menu">
+    <div class="menu-box">
+      <h1>Курьер у гор</h1>
+      <label class="field">
+        <span>Ник</span>
+        <input id="nickInput" type="text" maxlength="16" placeholder="Алекс" />
+      </label>
+      <div class="field">
+        <span>Облик</span>
+        <div id="skins" class="skins">
+          <button type="button" data-color="#d9483b" class="active">Курьер</button>
+          <button type="button" data-color="#2f7d57">Парка</button>
+          <button type="button" data-color="#3c6ea5">Худи</button>
+        </div>
+      </div>
+      <button id="playBtn" class="play-btn" type="button">Играть</button>
+    </div>
+  </div>
+
+  <script src="./game.js"></script>
+</body>
+</html>
